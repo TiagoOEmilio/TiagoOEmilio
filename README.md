@@ -3,7 +3,7 @@ Tiago Oliveira
 
 Computer Science Student · Recife, Brazil
 
-<a href="https://www.linkedin.com/in/tiagooemilio"><img src="https://img.shields.io/badge/LinkedIn-555555?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/TiagoOEmilio?tab=repositories"><img src="https://img.shields.io/badge/Projects-555555?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/TiagoOEmilio?tab=repositories"><img src="https://img.shields.io/badge/Projects-2B3137?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
 
 </div>
 About me
@@ -16,9 +16,9 @@ Computer Science student (1st semester), focused on Information Security and Cyb
 </td> <td width="45%" align="center" valign="middle"> <img src="./assets/seu-gif.gif" alt="GIF" width="100%"> </td> </tr> </table>
 Technologies and tools
 Languages and web development
-<img src="https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-555555?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/C++-555555?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 Tools and prototyping
-<img src="https://img.shields.io/badge/Arduino-555555?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
 Currently studying
 Linux
 Networking fundamentals
