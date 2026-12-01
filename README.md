@@ -3,7 +3,7 @@ Tiago Oliveira
 
 Computer Science Student · Recife, Brazil
 
-<a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-555555?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/TiagoOEmilio?tab=repositories"><img src="https://img.shields.io/badge/Projects-555555?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
+<a href="https://www.linkedin.com/in/tiagooemilio"><img src="https://img.shields.io/badge/LinkedIn-555555?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/TiagoOEmilio?tab=repositories"><img src="https://img.shields.io/badge/Projects-555555?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
 
 </div>
 About me
