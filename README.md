@@ -1,60 +1,36 @@
-🇧🇷 Português | 🇺🇸 English
+<div align="center">
+Tiago Oliveira
 
-# Olá, eu sou o Tiago 👋 | Hi, I'm Tiago 👋
+Computer Science Student · Recife, Brazil
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-555555?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/TiagoOEmilio?tab=repositories"><img src="https://img.shields.io/badge/Projects-555555?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
 
-<details open>
-<summary><b>🇧🇷 Português</b></summary>
+</div>
+About me
+<table> <tr> <td width="55%" valign="top">
 
-<br>
+Computer Science student (1st semester), focused on Information Security and Cybersecurity.
 
-Estudante de Ciência da Computação (1º período), com foco em **Segurança da Informação e Cibersegurança**.
 📍 Recife, PE
 
-### 🔐 Estudando atualmente
-- Linux
-- Fundamentos de redes
-- Segurança web
-- Pentest
+</td> <td width="45%" align="center" valign="middle"> <img src="./assets/seu-gif.gif" alt="GIF" width="100%"> </td> </tr> </table>
+Technologies and tools
+Languages and web development
+<img src="https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-555555?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/C++-555555?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+Tools and prototyping
+<img src="https://img.shields.io/badge/Arduino-555555?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+Currently studying
+Linux
+Networking fundamentals
+Web security
+Pentest
+Projects
+Agente-ia-fp: [one sentence about what the agent does] (Python)
+Noisy-light: [one sentence about the Arduino project] (C++)
+Goal
 
-### 📂 Projetos
-- **[Agente-ia-fp](https://github.com/TiagoOEmilio/Agente-ia-fp)**: [uma frase sobre o que o agente faz] (Python)
-- **[Noisy-light](https://github.com/TiagoOEmilio/Noisy-light)**: [uma frase sobre o projeto com Arduino] (C++)
+Looking for an internship or junior position to apply my knowledge and grow in security and technology.
 
-### 🎯 Objetivo
-Busco oportunidade de estágio ou posição júnior para aplicar meus conhecimentos e crescer na área de segurança e tecnologia.
+Contact
 
-</details>
-
-<details>
-<summary><b>🇺🇸 English</b></summary>
-
-<br>
-
-Computer Science student (1st semester), focused on **Information Security and Cybersecurity**.
-📍 Recife, Brazil
-
-### 🔐 Currently studying
-- Linux
-- Networking fundamentals
-- Web security
-- Penetration testing
-
-### 📂 Projects
-- **[Agente-ia-fp](https://github.com/TiagoOEmilio/Agente-ia-fp)**: [one sentence about what the agent does] (Python)
-- **[Noisy-light](https://github.com/TiagoOEmilio/Noisy-light)**: [one sentence about the Arduino project] (C++)
-
-### 🎯 Goal
-Looking for an internship or junior position where I can apply my knowledge and grow in security and technology.
-
-</details>
-
-### 📫 Contato | Contact
-[LinkedIn](https://www.linkedin.com/in/tiagooemilio/)
+LinkedIn
