@@ -37,8 +37,8 @@ I'm a 1st-semester Computer Science student building a foundation in security an
 
 | Project | Description | Language |
 |---------|-------------|----------|
-| [**Agente-ia-fp**](https://github.com/TiagoOEmilio/Agente-ia-fp) | [one sentence about what the agent does] | Python |
-| [**Noisy-light**](https://github.com/TiagoOEmilio/Noisy-light) | [one sentence about the Arduino project] | C++ |
+| [**Agente-ia-fp**](https://github.com/TiagoOEmilio/Agente-ia-fp) | Python CRUD project with AI agent | Python |
+| [**Noisy-light**](https://github.com/TiagoOEmilio/Noisy-light) | Arduino code for accessibility project Noisy Light | C++ |
 
 ## 🎯 Goal
 
