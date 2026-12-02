@@ -72,6 +72,12 @@ I'm a 1st-semester Computer Science student building a foundation in security, c
 | [**Agente-ia-fp**](https://github.com/TiagoOEmilio/Agente-ia-fp) | Python CRUD project with AI agent | Python |
 | [**Noisy-light**](https://github.com/TiagoOEmilio/Noisy-light) | Arduino code for accessibility project Noisy Light | C++ |
 
+## 🧠 Security Journey
+
+[![TryHackMe](https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=88cc14&logoColor=white&style=for-the-badge)](https://tryhackme.com/p/tiago.o.emilio)
+
+Practicing hands-on labs on Linux, networking, web security and pentesting.
+
 ## 🎯 Goal
 
 Looking for an internship or junior position to apply my knowledge and grow in security, cloud and technology.
@@ -79,8 +85,7 @@ Looking for an internship or junior position to apply my knowledge and grow in s
 ## 📫 Contact
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/tiagooemilio/)
-- 📧 [Gmail](mailto:SEU_EMAIL@gmail.com)
-- 🧠 [TryHackMe](https://tryhackme.com/p/SEU_USUARIO)
+- 📧 [Gmail](mailto:tiago.o.emilio@gmail.com)
 
 ---
 
